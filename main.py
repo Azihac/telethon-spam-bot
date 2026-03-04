@@ -30,11 +30,11 @@ def init_db():
 
 init_db()
 
-# --- SOZLAMALAR ---
-API_ID = 38636842
-API_HASH = '1a43445210e0af373ced52bcb435ceb1'
-BOT_TOKEN = '8649999421:AAE5v6F3Ctqf7Bx-ob7jvArYhgG1qQzlY1A'
-# ------------------
+
+
+API_ID = int(os.getenv("API_ID"))
+API_HASH = os.getenv("API_HASH")
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 bot = TelegramClient('sessions/main_bot_manager', API_ID, API_HASH)
 running_tasks = {} # {session_path: task}
